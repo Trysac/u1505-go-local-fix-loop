@@ -1,5 +1,6 @@
-// Package golocalfixloop is a small, dependency-free Go library: Go CLI that runs a repo's checks and asks a local Ollama model for fixes in rounds, limited to an editable file list, with caps and per-round speed metrics
+// Package golocalfixloop runs the checks of a repository and, while they fail, asks a local Ollama
+// model for fixes. Only files in an explicit list may change, the number of rounds and the total time
+// are capped, and the report has the time and the generation speed of every round.
 //
-// The public API is every exported identifier of this root package. Functions are pure: they do
-// no I/O, keep no global mutable state and report invalid input through returned errors.
+// The entry point is Run. See the README for command-line usage.
 package golocalfixloop
